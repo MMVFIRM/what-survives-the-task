@@ -1,0 +1,11 @@
+             raw  section  reuse  discovery  verify  extension  exact  deploy_ns  deploy_ms_per_task
+arm                                                                                                 
+unified   118440    24908  20838      34395   37181       1118    474   65731339            0.136940
+no_delta  115331    24908   8733      43011   37543       1136    474   65712830            0.136902
+replay    115275    24908   8559      43129   37543       1136    474   69484517            0.144759
+symbolic  118440    24908  20838      34395   37181       1118    474    8519052            0.017748
+unrounded execution time ratio 7.715804411101141
+Panel-specific least costly strategies after the controlled prefix legacy    p20
+novel     p22
+stress    p21
+dtype: object

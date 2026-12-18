@@ -1,0 +1,88 @@
+                            raw  exact
+mode      arm                         
+fresh     cold           120903    478
+          cold_symbolic  120903    478
+          fixed          139329    478
+          linear         129950    406
+          mlp            307200      0
+          no_delta       126756    478
+          replay         126756    478
+          symbolic       136768    478
+          unified        136768    478
+recurrent cold           120812    478
+          cold_symbolic  120812    478
+          fixed          136037    478
+          linear         112054    406
+          mlp            307200      0
+          no_delta       115331    474
+          replay         115275    474
+          symbolic       118440    474
+          unified        118440    474
+game              nim    rook  wythoff
+arm                                   
+active          71.69   98.40    85.62
+ceiling        100.00  100.00   100.00
+extra_uniform   42.80   99.42    55.86
+free_active     31.41   97.66    34.06
+free_uniform    23.34   84.66    24.32
+imitation       76.32   15.81    97.39
+initial          4.07    5.80    14.65
+no_imitation    34.07   97.66    34.89
+optimal        100.00  100.00   100.00
+proof           21.85   96.26    35.06
+strong          58.44   73.68    60.41
+teacher         28.77   43.81    36.75
+trees           71.29   46.85    85.04
+uniform         70.09   89.02    82.45
+weak            19.88   26.87    25.57
+game             nim    rook  wythoff
+arm                                  
+active         84.79   99.84    83.24
+ceiling       100.00  100.00   100.00
+free_active    40.61   98.83    30.44
+imitation      92.89   14.60    98.28
+initial         4.55    5.53    14.57
+no_challenge   82.21   99.81    83.75
+no_imitation   39.65   99.92    29.62
+optimal       100.00  100.00   100.00
+proof          26.81   99.53    29.37
+teacher        99.48   24.53    99.59
+trees          84.79   43.46    83.15
+uniform        80.55   86.88    74.77
+      study     game     contrast   mean    low   high
+0   Results     rook         demo   0.74  -0.04   1.95
+1   Results     rook        after  82.59  79.13  85.63
+2   Results     rook       target   9.38   4.67  14.68
+3   Results     rook      teacher  54.60  47.24  61.02
+4   Results     rook  interaction  -3.62  -6.78  -0.66
+5   Results      nim         demo  40.28  27.60  52.48
+6   Results      nim        after  -4.62 -16.60   5.12
+7   Results      nim       target   1.60  -7.42  11.93
+8   Results      nim      teacher  42.93  30.70  54.44
+9   Results      nim  interaction  -6.47 -20.23   6.66
+10  Results  wythoff         demo  51.55  35.91  65.35
+11  Results  wythoff        after -11.78 -24.35  -1.31
+12  Results  wythoff       target   3.17 -14.20  21.25
+13  Results  wythoff      teacher  48.87  32.56  64.06
+14  Results  wythoff  interaction  -6.58 -27.69  14.38
+15  Results     mean         demo  30.86  25.02  36.40
+16  Results     mean        after  22.06  17.29  26.14
+17  Results     mean       target   4.72  -1.87  11.30
+18  Results     mean      teacher  48.80  41.98  55.49
+19  Results     mean  interaction  -5.56 -13.88   2.16
+20   Stress     rook         demo   1.01  -0.27   3.19
+21   Stress     rook        after  85.24  82.63  87.69
+22   Stress     rook       target  12.97   7.67  19.12
+23   Stress     rook      teacher  75.31  71.61  78.82
+24   Stress      nim         demo  44.17  29.38  57.91
+25   Stress      nim        after  -8.10 -17.95   0.19
+26   Stress      nim       target   4.24  -8.12  17.93
+27   Stress      nim      teacher -14.70 -23.20  -7.37
+28   Stress  wythoff         demo  52.79  38.18  66.01
+29   Stress  wythoff        after -15.04 -29.50  -2.61
+30   Stress  wythoff       target   8.46 -11.01  27.69
+31   Stress  wythoff      teacher -16.35 -30.73  -4.01
+32   Stress     mean         demo  32.66  25.41  38.97
+33   Stress     mean        after  20.70  13.60  26.69
+34   Stress     mean       target   8.56   0.07  17.18
+35   Stress     mean      teacher  14.75   8.06  20.36

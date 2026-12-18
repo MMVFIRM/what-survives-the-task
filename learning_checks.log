@@ -1,0 +1,25 @@
+arm
+e0        1.908157
+e1        2.081626
+e16       1.726020
+e256      1.723572
+e4        1.739232
+e64       1.738567
+local     2.001040
+return    1.516204
+sham      1.794415
+spread    1.797745
+dtype: float64
+ legacy simplified rule agreement 0.8680555555555556
+ novel simplified rule agreement 0.9348958333333334
+ stress simplified rule agreement 0.890625
+confirm/ legacy simplified rule agreement 0.8854166666666666
+confirm/ novel simplified rule agreement 0.9466145833333334
+confirm/ stress simplified rule agreement 0.9027777777777778
+   study  panel  best_constant  learned  hybrid  selection_gain  baseline_gap      net
+ primary legacy        1.58321  1.53395 1.47528         0.04926       0.10793 -0.05867
+ primary  novel        1.64412  1.42753 1.48206         0.21659       0.16206  0.05453
+ primary stress        1.55905  1.59271 1.57389        -0.03366      -0.01484 -0.01883
+confirm/ legacy        1.58307  1.53339 1.48778         0.04969       0.09529 -0.04560
+confirm/  novel        1.64919  1.42992 1.48528         0.21927       0.16391  0.05536
+confirm/ stress        1.53710  1.54788 1.55131        -0.01078      -0.01421  0.00343
